@@ -1,0 +1,25 @@
+{
+  "observations": [
+    "The dataset contains 384 verified images across train (300), valid (62), and test (22) splits.",
+    "Classes are balanced 50/50: Defective (192) and Non defective (192).",
+    "rails.csv has shape 384 rows x 4 columns with 0 missing values and 0 duplicate rows.",
+    "All 384 images have uniform resolution 224.0x224.0 px (aspect ratio 1.0).",
+    "Image formats consist of JPEG (383), WEBP (1).",
+    "Color modes: 384 RGB images, 0 Grayscale images, and 0 other mode images.",
+    "Quality check found 0 corrupted images and 6 exact MD5 duplicate entries across 3 groups.",
+    "File sizes range from 14.98 KB to 52.98 KB (mean 33.96 KB, total 12.74 MB)."
+  ],
+  "charts_generated": [
+    "class_distribution_bar.png",
+    "class_distribution_pie.png",
+    "dataset_split_distribution.png",
+    "image_width_histogram.png",
+    "image_height_histogram.png",
+    "image_format_chart.png",
+    "image_file_size_chart.png",
+    "rgb_grayscale_distribution.png",
+    "sample_defective_images.png",
+    "sample_non_defective_images.png",
+    "sample_image_gallery.png"
+  ]
+}
