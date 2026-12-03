@@ -1,0 +1,16 @@
+RAILWAY TRACK FAULT DATASET - EDA REPORT (V2.0)
+=======================================================
+Dataset Directory   : D:\Project\RailwayTrack_DeepLearning\dataset
+Total Images        : 384
+Classes (2)         : ['Defective', 'Non defective']
+Class Counts        : {'Defective': 192, 'Non defective': 192}
+Class Imbalance Ratio: 1.0 (1.0 = perfectly balanced)
+Split Counts        : {'train': 300, 'valid': 62, 'test': 22}
+Split x Class       : {'test': {'Defective': 11, 'Non defective': 11}, 'train': {'Defective': 150, 'Non defective': 150}, 'valid': {'Defective': 31, 'Non defective': 31}}
+Image Formats       : {'JPEG': 383, 'WEBP': 1}
+Unique Resolutions  : {'224x224': 384}
+Width Stats (px)    : {'min': 224, 'max': 224, 'mean': 224.0}
+Height Stats (px)   : {'min': 224, 'max': 224, 'mean': 224.0}
+File Size (KB)      : min=14.98, mean=33.96, max=52.98
+Corrupted Images    : 0
+Unique MD5 Hashes   : 381 (duplicate entries: 6)

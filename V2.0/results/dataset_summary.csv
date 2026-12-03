@@ -1,0 +1,385 @@
+split,class,filename,filepath,file_size_kb,format,mode,width,height,is_corrupted
+test,Defective,IMG_20201114_100159.jpg,test/Defective/IMG_20201114_100159.jpg,33.58,JPEG,RGB,224,224,False
+test,Defective,IMG_20201114_100209.jpg,test/Defective/IMG_20201114_100209.jpg,32.57,JPEG,RGB,224,224,False
+test,Defective,IMG_20201114_101124.jpg,test/Defective/IMG_20201114_101124.jpg,36.04,JPEG,RGB,224,224,False
+test,Defective,IMG_20201114_101200.jpg,test/Defective/IMG_20201114_101200.jpg,33.35,JPEG,RGB,224,224,False
+test,Defective,IMG_20201114_102203.jpg,test/Defective/IMG_20201114_102203.jpg,37.38,JPEG,RGB,224,224,False
+test,Defective,IMG_20201114_102222.jpg,test/Defective/IMG_20201114_102222.jpg,37.3,JPEG,RGB,224,224,False
+test,Defective,IMG_20201114_102819.jpg,test/Defective/IMG_20201114_102819.jpg,30.5,JPEG,RGB,224,224,False
+test,Defective,IMG_20201114_103110.jpg,test/Defective/IMG_20201114_103110.jpg,36.72,JPEG,RGB,224,224,False
+test,Defective,IMG_20201211_121712.jpg,test/Defective/IMG_20201211_121712.jpg,42.79,JPEG,RGB,224,224,False
+test,Defective,IMG_20201211_121712_1.jpg,test/Defective/IMG_20201211_121712_1.jpg,40.87,JPEG,RGB,224,224,False
+test,Defective,IMG_20201211_121713.jpg,test/Defective/IMG_20201211_121713.jpg,42.75,JPEG,RGB,224,224,False
+test,Non defective,IMG_20201114_100023.jpg,test/Non defective/IMG_20201114_100023.jpg,29.35,JPEG,RGB,224,224,False
+test,Non defective,IMG_20201114_100344.jpg,test/Non defective/IMG_20201114_100344.jpg,37.85,JPEG,RGB,224,224,False
+test,Non defective,IMG_20201114_100358.jpg,test/Non defective/IMG_20201114_100358.jpg,37.4,JPEG,RGB,224,224,False
+test,Non defective,IMG_20201114_101633.jpg,test/Non defective/IMG_20201114_101633.jpg,36.0,JPEG,RGB,224,224,False
+test,Non defective,IMG_20201114_101756.jpg,test/Non defective/IMG_20201114_101756.jpg,35.39,JPEG,RGB,224,224,False
+test,Non defective,IMG_20201114_101907.jpg,test/Non defective/IMG_20201114_101907.jpg,36.42,JPEG,RGB,224,224,False
+test,Non defective,IMG_20201114_102253.jpg,test/Non defective/IMG_20201114_102253.jpg,35.05,JPEG,RGB,224,224,False
+test,Non defective,IMG_20201114_102431.jpg,test/Non defective/IMG_20201114_102431.jpg,30.92,JPEG,RGB,224,224,False
+test,Non defective,IMG_20201114_102710.jpg,test/Non defective/IMG_20201114_102710.jpg,35.54,JPEG,RGB,224,224,False
+test,Non defective,IMG_20201114_102909.jpg,test/Non defective/IMG_20201114_102909.jpg,30.52,JPEG,RGB,224,224,False
+test,Non defective,IMG_20201114_102945.jpg,test/Non defective/IMG_20201114_102945.jpg,30.31,JPEG,RGB,224,224,False
+train,Defective,131004959_171473721383413_8222187747086021011_n.jpg,train/Defective/131004959_171473721383413_8222187747086021011_n.jpg,40.59,JPEG,RGB,224,224,False
+train,Defective,131051004_382613492830631_1306891331783850055_n.jpg,train/Defective/131051004_382613492830631_1306891331783850055_n.jpg,38.33,JPEG,RGB,224,224,False
+train,Defective,131065180_999185033824671_7735147288489715620_n.jpg,train/Defective/131065180_999185033824671_7735147288489715620_n.jpg,38.16,JPEG,RGB,224,224,False
+train,Defective,131084537_190751489449739_279862595635733772_n.jpg,train/Defective/131084537_190751489449739_279862595635733772_n.jpg,32.01,JPEG,RGB,224,224,False
+train,Defective,131092897_149705809860659_8798464983059531038_n.jpg,train/Defective/131092897_149705809860659_8798464983059531038_n.jpg,39.88,JPEG,RGB,224,224,False
+train,Defective,131098429_134147575143001_1246437012995704959_n.jpg,train/Defective/131098429_134147575143001_1246437012995704959_n.jpg,40.05,JPEG,RGB,224,224,False
+train,Defective,131129946_140815574232570_8925999503657494497_n.jpg,train/Defective/131129946_140815574232570_8925999503657494497_n.jpg,34.94,JPEG,RGB,224,224,False
+train,Defective,131275810_2686956714949012_5021348409242545922_n.jpg,train/Defective/131275810_2686956714949012_5021348409242545922_n.jpg,32.17,JPEG,RGB,224,224,False
+train,Defective,131348023_405054987354853_8834671660058234194_n.jpg,train/Defective/131348023_405054987354853_8834671660058234194_n.jpg,32.59,JPEG,RGB,224,224,False
+train,Defective,131437543_500273490949549_5045378072687137331_n.jpg,train/Defective/131437543_500273490949549_5045378072687137331_n.jpg,31.81,JPEG,RGB,224,224,False
+train,Defective,2007.05.16_-_002_Broken_rail_weld_-_Flickr_-_faxepl (1).jpg,train/Defective/2007.05.16_-_002_Broken_rail_weld_-_Flickr_-_faxepl (1).jpg,35.84,JPEG,RGB,224,224,False
+train,Defective,2007.05.16_-_002_Broken_rail_weld_-_Flickr_-_faxepl.jpg,train/Defective/2007.05.16_-_002_Broken_rail_weld_-_Flickr_-_faxepl.jpg,35.84,JPEG,RGB,224,224,False
+train,Defective,6411009.jpg,train/Defective/6411009.jpg,23.07,JPEG,RGB,224,224,False
+train,Defective,89e8b1a9ca8c41919021f8f4faaf37f0.jpg,train/Defective/89e8b1a9ca8c41919021f8f4faaf37f0.jpg,37.48,JPEG,RGB,224,224,False
+train,Defective,azer2003120026fbtr.jpg,train/Defective/azer2003120026fbtr.jpg,35.47,JPEG,RGB,224,224,False
+train,Defective,b17bf671d87cb6c9d6cfcd2aafc8e13a.jpg,train/Defective/b17bf671d87cb6c9d6cfcd2aafc8e13a.jpg,34.26,JPEG,RGB,224,224,False
+train,Defective,Broken_railroad_tracks_1.jpg,train/Defective/Broken_railroad_tracks_1.jpg,36.87,JPEG,RGB,224,224,False
+train,Defective,cracked-rail.webp,train/Defective/cracked-rail.webp,52.98,WEBP,RGB,224,224,False
+train,Defective,damagetotrackfromcollisionlfb.jpg,train/Defective/damagetotrackfromcollisionlfb.jpg,33.58,JPEG,RGB,224,224,False
+train,Defective,dbb9223f7e652986a00c0dd8d8f1ccf8 (1).jpg,train/Defective/dbb9223f7e652986a00c0dd8d8f1ccf8 (1).jpg,37.66,JPEG,RGB,224,224,False
+train,Defective,dbb9223f7e652986a00c0dd8d8f1ccf8.jpg,train/Defective/dbb9223f7e652986a00c0dd8d8f1ccf8.jpg,37.66,JPEG,RGB,224,224,False
+train,Defective,download (1).jpeg,train/Defective/download (1).jpeg,22.55,JPEG,RGB,224,224,False
+train,Defective,download (2).jpeg,train/Defective/download (2).jpeg,29.79,JPEG,RGB,224,224,False
+train,Defective,download (3).jpeg,train/Defective/download (3).jpeg,23.1,JPEG,RGB,224,224,False
+train,Defective,download (4).jpeg,train/Defective/download (4).jpeg,21.24,JPEG,RGB,224,224,False
+train,Defective,download (5).jpeg,train/Defective/download (5).jpeg,32.51,JPEG,RGB,224,224,False
+train,Defective,download (6).jpeg,train/Defective/download (6).jpeg,22.21,JPEG,RGB,224,224,False
+train,Defective,E116_8996 (1).jpg,train/Defective/E116_8996 (1).jpg,35.42,JPEG,RGB,224,224,False
+train,Defective,E116_8996.jpg,train/Defective/E116_8996.jpg,35.42,JPEG,RGB,224,224,False
+train,Defective,es5n3o3y5cu11.jpg,train/Defective/es5n3o3y5cu11.jpg,32.77,JPEG,RGB,224,224,False
+train,Defective,images (1).jpeg,train/Defective/images (1).jpeg,22.12,JPEG,RGB,224,224,False
+train,Defective,images (2).jpeg,train/Defective/images (2).jpeg,23.62,JPEG,RGB,224,224,False
+train,Defective,images (3).jpeg,train/Defective/images (3).jpeg,22.71,JPEG,RGB,224,224,False
+train,Defective,images (4).jpeg,train/Defective/images (4).jpeg,27.63,JPEG,RGB,224,224,False
+train,Defective,images (5).jpeg,train/Defective/images (5).jpeg,23.59,JPEG,RGB,224,224,False
+train,Defective,images (6).jpeg,train/Defective/images (6).jpeg,29.41,JPEG,RGB,224,224,False
+train,Defective,images (7).jpeg,train/Defective/images (7).jpeg,24.88,JPEG,RGB,224,224,False
+train,Defective,images (8).jpeg,train/Defective/images (8).jpeg,32.19,JPEG,RGB,224,224,False
+train,Defective,images.jpeg,train/Defective/images.jpeg,14.98,JPEG,RGB,224,224,False
+train,Defective,img.jpg,train/Defective/img.jpg,24.03,JPEG,RGB,224,224,False
+train,Defective,IMG_20201114_100202.jpg,train/Defective/IMG_20201114_100202.jpg,32.5,JPEG,RGB,224,224,False
+train,Defective,IMG_20201114_100206.jpg,train/Defective/IMG_20201114_100206.jpg,33.01,JPEG,RGB,224,224,False
+train,Defective,IMG_20201114_100220.jpg,train/Defective/IMG_20201114_100220.jpg,33.45,JPEG,RGB,224,224,False
+train,Defective,IMG_20201114_100226.jpg,train/Defective/IMG_20201114_100226.jpg,31.29,JPEG,RGB,224,224,False
+train,Defective,IMG_20201114_100946.jpg,train/Defective/IMG_20201114_100946.jpg,36.31,JPEG,RGB,224,224,False
+train,Defective,IMG_20201114_100947.jpg,train/Defective/IMG_20201114_100947.jpg,33.16,JPEG,RGB,224,224,False
+train,Defective,IMG_20201114_100950.jpg,train/Defective/IMG_20201114_100950.jpg,36.97,JPEG,RGB,224,224,False
+train,Defective,IMG_20201114_101121.jpg,train/Defective/IMG_20201114_101121.jpg,38.66,JPEG,RGB,224,224,False
+train,Defective,IMG_20201114_101130.jpg,train/Defective/IMG_20201114_101130.jpg,39.64,JPEG,RGB,224,224,False
+train,Defective,IMG_20201114_101134.jpg,train/Defective/IMG_20201114_101134.jpg,35.61,JPEG,RGB,224,224,False
+train,Defective,IMG_20201114_101138.jpg,train/Defective/IMG_20201114_101138.jpg,38.17,JPEG,RGB,224,224,False
+train,Defective,IMG_20201114_101143.jpg,train/Defective/IMG_20201114_101143.jpg,39.41,JPEG,RGB,224,224,False
+train,Defective,IMG_20201114_101148.jpg,train/Defective/IMG_20201114_101148.jpg,37.41,JPEG,RGB,224,224,False
+train,Defective,IMG_20201114_101149.jpg,train/Defective/IMG_20201114_101149.jpg,37.26,JPEG,RGB,224,224,False
+train,Defective,IMG_20201114_101157.jpg,train/Defective/IMG_20201114_101157.jpg,35.66,JPEG,RGB,224,224,False
+train,Defective,IMG_20201114_101537.jpg,train/Defective/IMG_20201114_101537.jpg,33.18,JPEG,RGB,224,224,False
+train,Defective,IMG_20201114_101539.jpg,train/Defective/IMG_20201114_101539.jpg,25.54,JPEG,RGB,224,224,False
+train,Defective,IMG_20201114_101541.jpg,train/Defective/IMG_20201114_101541.jpg,32.97,JPEG,RGB,224,224,False
+train,Defective,IMG_20201114_101612.jpg,train/Defective/IMG_20201114_101612.jpg,33.44,JPEG,RGB,224,224,False
+train,Defective,IMG_20201114_101614.jpg,train/Defective/IMG_20201114_101614.jpg,28.53,JPEG,RGB,224,224,False
+train,Defective,IMG_20201114_101628.jpg,train/Defective/IMG_20201114_101628.jpg,35.02,JPEG,RGB,224,224,False
+train,Defective,IMG_20201114_101630.jpg,train/Defective/IMG_20201114_101630.jpg,29.14,JPEG,RGB,224,224,False
+train,Defective,IMG_20201114_101637.jpg,train/Defective/IMG_20201114_101637.jpg,27.43,JPEG,RGB,224,224,False
+train,Defective,IMG_20201114_101658.jpg,train/Defective/IMG_20201114_101658.jpg,37.35,JPEG,RGB,224,224,False
+train,Defective,IMG_20201114_101700.jpg,train/Defective/IMG_20201114_101700.jpg,38.44,JPEG,RGB,224,224,False
+train,Defective,IMG_20201114_101820.jpg,train/Defective/IMG_20201114_101820.jpg,32.21,JPEG,RGB,224,224,False
+train,Defective,IMG_20201114_101823.jpg,train/Defective/IMG_20201114_101823.jpg,25.38,JPEG,RGB,224,224,False
+train,Defective,IMG_20201114_101830.jpg,train/Defective/IMG_20201114_101830.jpg,36.6,JPEG,RGB,224,224,False
+train,Defective,IMG_20201114_101835.jpg,train/Defective/IMG_20201114_101835.jpg,28.31,JPEG,RGB,224,224,False
+train,Defective,IMG_20201114_101930.jpg,train/Defective/IMG_20201114_101930.jpg,27.22,JPEG,RGB,224,224,False
+train,Defective,IMG_20201114_101938.jpg,train/Defective/IMG_20201114_101938.jpg,33.41,JPEG,RGB,224,224,False
+train,Defective,IMG_20201114_101946.jpg,train/Defective/IMG_20201114_101946.jpg,36.89,JPEG,RGB,224,224,False
+train,Defective,IMG_20201114_101952.jpg,train/Defective/IMG_20201114_101952.jpg,33.6,JPEG,RGB,224,224,False
+train,Defective,IMG_20201114_102004.jpg,train/Defective/IMG_20201114_102004.jpg,32.63,JPEG,RGB,224,224,False
+train,Defective,IMG_20201114_102009.jpg,train/Defective/IMG_20201114_102009.jpg,36.99,JPEG,RGB,224,224,False
+train,Defective,IMG_20201114_102011.jpg,train/Defective/IMG_20201114_102011.jpg,33.7,JPEG,RGB,224,224,False
+train,Defective,IMG_20201114_102017.jpg,train/Defective/IMG_20201114_102017.jpg,37.03,JPEG,RGB,224,224,False
+train,Defective,IMG_20201114_102019.jpg,train/Defective/IMG_20201114_102019.jpg,35.35,JPEG,RGB,224,224,False
+train,Defective,IMG_20201114_102022.jpg,train/Defective/IMG_20201114_102022.jpg,33.44,JPEG,RGB,224,224,False
+train,Defective,IMG_20201114_102035.jpg,train/Defective/IMG_20201114_102035.jpg,32.58,JPEG,RGB,224,224,False
+train,Defective,IMG_20201114_102044.jpg,train/Defective/IMG_20201114_102044.jpg,35.66,JPEG,RGB,224,224,False
+train,Defective,IMG_20201114_102058.jpg,train/Defective/IMG_20201114_102058.jpg,29.76,JPEG,RGB,224,224,False
+train,Defective,IMG_20201114_102124.jpg,train/Defective/IMG_20201114_102124.jpg,34.34,JPEG,RGB,224,224,False
+train,Defective,IMG_20201114_102154.jpg,train/Defective/IMG_20201114_102154.jpg,40.04,JPEG,RGB,224,224,False
+train,Defective,IMG_20201114_102200.jpg,train/Defective/IMG_20201114_102200.jpg,32.84,JPEG,RGB,224,224,False
+train,Defective,IMG_20201114_102206.jpg,train/Defective/IMG_20201114_102206.jpg,35.42,JPEG,RGB,224,224,False
+train,Defective,IMG_20201114_102215.jpg,train/Defective/IMG_20201114_102215.jpg,37.21,JPEG,RGB,224,224,False
+train,Defective,IMG_20201114_102217.jpg,train/Defective/IMG_20201114_102217.jpg,33.21,JPEG,RGB,224,224,False
+train,Defective,IMG_20201114_102230.jpg,train/Defective/IMG_20201114_102230.jpg,37.25,JPEG,RGB,224,224,False
+train,Defective,IMG_20201114_102338.jpg,train/Defective/IMG_20201114_102338.jpg,34.96,JPEG,RGB,224,224,False
+train,Defective,IMG_20201114_102340.jpg,train/Defective/IMG_20201114_102340.jpg,26.13,JPEG,RGB,224,224,False
+train,Defective,IMG_20201114_102348.jpg,train/Defective/IMG_20201114_102348.jpg,30.28,JPEG,RGB,224,224,False
+train,Defective,IMG_20201114_102415.jpg,train/Defective/IMG_20201114_102415.jpg,33.72,JPEG,RGB,224,224,False
+train,Defective,IMG_20201114_102726.jpg,train/Defective/IMG_20201114_102726.jpg,33.24,JPEG,RGB,224,224,False
+train,Defective,IMG_20201114_102729.jpg,train/Defective/IMG_20201114_102729.jpg,26.3,JPEG,RGB,224,224,False
+train,Defective,IMG_20201114_102732.jpg,train/Defective/IMG_20201114_102732.jpg,27.44,JPEG,RGB,224,224,False
+train,Defective,IMG_20201114_102741.jpg,train/Defective/IMG_20201114_102741.jpg,22.07,JPEG,RGB,224,224,False
+train,Defective,IMG_20201114_102808.jpg,train/Defective/IMG_20201114_102808.jpg,32.72,JPEG,RGB,224,224,False
+train,Defective,IMG_20201114_102811.jpg,train/Defective/IMG_20201114_102811.jpg,32.75,JPEG,RGB,224,224,False
+train,Defective,IMG_20201114_102816.jpg,train/Defective/IMG_20201114_102816.jpg,30.25,JPEG,RGB,224,224,False
+train,Defective,IMG_20201114_102824.jpg,train/Defective/IMG_20201114_102824.jpg,31.81,JPEG,RGB,224,224,False
+train,Defective,IMG_20201114_102936.jpg,train/Defective/IMG_20201114_102936.jpg,25.69,JPEG,RGB,224,224,False
+train,Defective,IMG_20201114_102939.jpg,train/Defective/IMG_20201114_102939.jpg,28.68,JPEG,RGB,224,224,False
+train,Defective,IMG_20201114_103041.jpg,train/Defective/IMG_20201114_103041.jpg,31.6,JPEG,RGB,224,224,False
+train,Defective,IMG_20201114_103058.jpg,train/Defective/IMG_20201114_103058.jpg,25.45,JPEG,RGB,224,224,False
+train,Defective,IMG_20201114_103059.jpg,train/Defective/IMG_20201114_103059.jpg,28.53,JPEG,RGB,224,224,False
+train,Defective,IMG_20201114_103138.jpg,train/Defective/IMG_20201114_103138.jpg,33.95,JPEG,RGB,224,224,False
+train,Defective,IMG_20201114_103150.jpg,train/Defective/IMG_20201114_103150.jpg,32.68,JPEG,RGB,224,224,False
+train,Defective,IMG_20201211_112617.jpg,train/Defective/IMG_20201211_112617.jpg,42.32,JPEG,RGB,224,224,False
+train,Defective,IMG_20201211_112622.jpg,train/Defective/IMG_20201211_112622.jpg,37.87,JPEG,RGB,224,224,False
+train,Defective,IMG_20201211_112635.jpg,train/Defective/IMG_20201211_112635.jpg,44.27,JPEG,RGB,224,224,False
+train,Defective,IMG_20201211_112701.jpg,train/Defective/IMG_20201211_112701.jpg,44.97,JPEG,RGB,224,224,False
+train,Defective,IMG_20201211_112709.jpg,train/Defective/IMG_20201211_112709.jpg,44.87,JPEG,RGB,224,224,False
+train,Defective,IMG_20201211_112717.jpg,train/Defective/IMG_20201211_112717.jpg,37.4,JPEG,RGB,224,224,False
+train,Defective,IMG_20201211_112721.jpg,train/Defective/IMG_20201211_112721.jpg,36.59,JPEG,RGB,224,224,False
+train,Defective,IMG_20201211_112802.jpg,train/Defective/IMG_20201211_112802.jpg,43.87,JPEG,RGB,224,224,False
+train,Defective,IMG_20201211_112807.jpg,train/Defective/IMG_20201211_112807.jpg,45.01,JPEG,RGB,224,224,False
+train,Defective,IMG_20201211_112812.jpg,train/Defective/IMG_20201211_112812.jpg,44.99,JPEG,RGB,224,224,False
+train,Defective,IMG_20201211_112817.jpg,train/Defective/IMG_20201211_112817.jpg,43.48,JPEG,RGB,224,224,False
+train,Defective,IMG_20201211_112838.jpg,train/Defective/IMG_20201211_112838.jpg,37.53,JPEG,RGB,224,224,False
+train,Defective,IMG_20201211_112859.jpg,train/Defective/IMG_20201211_112859.jpg,38.73,JPEG,RGB,224,224,False
+train,Defective,IMG_20201211_112904.jpg,train/Defective/IMG_20201211_112904.jpg,34.52,JPEG,RGB,224,224,False
+train,Defective,IMG_20201211_112911.jpg,train/Defective/IMG_20201211_112911.jpg,35.26,JPEG,RGB,224,224,False
+train,Defective,IMG_20201211_112914.jpg,train/Defective/IMG_20201211_112914.jpg,33.26,JPEG,RGB,224,224,False
+train,Defective,IMG_20201211_112917.jpg,train/Defective/IMG_20201211_112917.jpg,30.5,JPEG,RGB,224,224,False
+train,Defective,IMG_20201211_112924.jpg,train/Defective/IMG_20201211_112924.jpg,33.59,JPEG,RGB,224,224,False
+train,Defective,IMG_20201211_112949.jpg,train/Defective/IMG_20201211_112949.jpg,32.69,JPEG,RGB,224,224,False
+train,Defective,IMG_20201211_112951.jpg,train/Defective/IMG_20201211_112951.jpg,30.16,JPEG,RGB,224,224,False
+train,Defective,IMG_20201211_113317.jpg,train/Defective/IMG_20201211_113317.jpg,22.93,JPEG,RGB,224,224,False
+train,Defective,IMG_20201211_113324.jpg,train/Defective/IMG_20201211_113324.jpg,28.74,JPEG,RGB,224,224,False
+train,Defective,IMG_20201211_113329.jpg,train/Defective/IMG_20201211_113329.jpg,32.78,JPEG,RGB,224,224,False
+train,Defective,IMG_20201211_113346.jpg,train/Defective/IMG_20201211_113346.jpg,29.91,JPEG,RGB,224,224,False
+train,Defective,IMG_20201211_113354.jpg,train/Defective/IMG_20201211_113354.jpg,29.92,JPEG,RGB,224,224,False
+train,Defective,IMG_20201211_113410.jpg,train/Defective/IMG_20201211_113410.jpg,31.79,JPEG,RGB,224,224,False
+train,Defective,IMG_20201211_113415.jpg,train/Defective/IMG_20201211_113415.jpg,31.82,JPEG,RGB,224,224,False
+train,Defective,IMG_20201211_113434.jpg,train/Defective/IMG_20201211_113434.jpg,31.1,JPEG,RGB,224,224,False
+train,Defective,IMG_20201211_113440.jpg,train/Defective/IMG_20201211_113440.jpg,37.33,JPEG,RGB,224,224,False
+train,Defective,IMG_20201211_113506.jpg,train/Defective/IMG_20201211_113506.jpg,35.83,JPEG,RGB,224,224,False
+train,Defective,IMG_20201211_113626.jpg,train/Defective/IMG_20201211_113626.jpg,36.81,JPEG,RGB,224,224,False
+train,Defective,IMG_20201211_113650.jpg,train/Defective/IMG_20201211_113650.jpg,31.62,JPEG,RGB,224,224,False
+train,Defective,IMG_20201211_113654.jpg,train/Defective/IMG_20201211_113654.jpg,24.15,JPEG,RGB,224,224,False
+train,Defective,IMG_20201211_113656.jpg,train/Defective/IMG_20201211_113656.jpg,38.78,JPEG,RGB,224,224,False
+train,Defective,IMG_20201211_114126.jpg,train/Defective/IMG_20201211_114126.jpg,40.93,JPEG,RGB,224,224,False
+train,Defective,IMG_20201211_121214.jpg,train/Defective/IMG_20201211_121214.jpg,43.81,JPEG,RGB,224,224,False
+train,Defective,JS76994453.jpg,train/Defective/JS76994453.jpg,17.55,JPEG,RGB,224,224,False
+train,Defective,pic_1502805739.jpg,train/Defective/pic_1502805739.jpg,35.82,JPEG,RGB,224,224,False
+train,Defective,ral55.jpg,train/Defective/ral55.jpg,28.3,JPEG,RGB,224,224,False
+train,Defective,Schienenbruch.jpg,train/Defective/Schienenbruch.jpg,27.51,JPEG,RGB,224,224,False
+train,Defective,SN_RDH_GTW_BrokenRail_2.jpg.gallery.jpg,train/Defective/SN_RDH_GTW_BrokenRail_2.jpg.gallery.jpg,26.26,JPEG,RGB,224,224,False
+train,Defective,unnamed.jpg,train/Defective/unnamed.jpg,34.06,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_100021.jpg,train/Non defective/IMG_20201114_100021.jpg,29.88,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_100032.jpg,train/Non defective/IMG_20201114_100032.jpg,33.23,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_100044.jpg,train/Non defective/IMG_20201114_100044.jpg,32.72,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_100046.jpg,train/Non defective/IMG_20201114_100046.jpg,30.12,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_100050.jpg,train/Non defective/IMG_20201114_100050.jpg,31.51,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_100052.jpg,train/Non defective/IMG_20201114_100052.jpg,32.3,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_100101.jpg,train/Non defective/IMG_20201114_100101.jpg,33.48,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_100107.jpg,train/Non defective/IMG_20201114_100107.jpg,32.27,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_100110.jpg,train/Non defective/IMG_20201114_100110.jpg,32.19,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_100114.jpg,train/Non defective/IMG_20201114_100114.jpg,31.28,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_100130.jpg,train/Non defective/IMG_20201114_100130.jpg,31.9,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_100134.jpg,train/Non defective/IMG_20201114_100134.jpg,30.35,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_100139.jpg,train/Non defective/IMG_20201114_100139.jpg,29.21,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_100140.jpg,train/Non defective/IMG_20201114_100140.jpg,28.56,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_100215.jpg,train/Non defective/IMG_20201114_100215.jpg,33.35,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_100230.jpg,train/Non defective/IMG_20201114_100230.jpg,31.58,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_100237.jpg,train/Non defective/IMG_20201114_100237.jpg,36.11,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_100242.jpg,train/Non defective/IMG_20201114_100242.jpg,34.88,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_100245.jpg,train/Non defective/IMG_20201114_100245.jpg,34.21,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_100248.jpg,train/Non defective/IMG_20201114_100248.jpg,34.06,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_100250.jpg,train/Non defective/IMG_20201114_100250.jpg,34.34,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_100259.jpg,train/Non defective/IMG_20201114_100259.jpg,36.95,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_100301.jpg,train/Non defective/IMG_20201114_100301.jpg,35.6,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_100303.jpg,train/Non defective/IMG_20201114_100303.jpg,35.53,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_100310.jpg,train/Non defective/IMG_20201114_100310.jpg,32.05,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_100315.jpg,train/Non defective/IMG_20201114_100315.jpg,31.78,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_100324.jpg,train/Non defective/IMG_20201114_100324.jpg,38.09,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_100325.jpg,train/Non defective/IMG_20201114_100325.jpg,37.94,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_100328.jpg,train/Non defective/IMG_20201114_100328.jpg,37.15,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_100330.jpg,train/Non defective/IMG_20201114_100330.jpg,35.69,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_100346.jpg,train/Non defective/IMG_20201114_100346.jpg,37.54,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_100356.jpg,train/Non defective/IMG_20201114_100356.jpg,34.32,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_100406.jpg,train/Non defective/IMG_20201114_100406.jpg,35.58,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_100407.jpg,train/Non defective/IMG_20201114_100407.jpg,36.54,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_100412.jpg,train/Non defective/IMG_20201114_100412.jpg,38.51,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_100416.jpg,train/Non defective/IMG_20201114_100416.jpg,37.0,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_100421.jpg,train/Non defective/IMG_20201114_100421.jpg,36.05,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_100428.jpg,train/Non defective/IMG_20201114_100428.jpg,38.87,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_100437.jpg,train/Non defective/IMG_20201114_100437.jpg,36.76,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_100447.jpg,train/Non defective/IMG_20201114_100447.jpg,37.16,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_100549.jpg,train/Non defective/IMG_20201114_100549.jpg,28.76,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_100756.jpg,train/Non defective/IMG_20201114_100756.jpg,42.03,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_100805.jpg,train/Non defective/IMG_20201114_100805.jpg,35.89,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_100808.jpg,train/Non defective/IMG_20201114_100808.jpg,34.13,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_100829.jpg,train/Non defective/IMG_20201114_100829.jpg,36.2,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_100831.jpg,train/Non defective/IMG_20201114_100831.jpg,37.44,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_100840.jpg,train/Non defective/IMG_20201114_100840.jpg,40.17,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_100849.jpg,train/Non defective/IMG_20201114_100849.jpg,39.1,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_100853.jpg,train/Non defective/IMG_20201114_100853.jpg,42.42,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_100904.jpg,train/Non defective/IMG_20201114_100904.jpg,36.06,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_100926.jpg,train/Non defective/IMG_20201114_100926.jpg,38.11,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_101019.jpg,train/Non defective/IMG_20201114_101019.jpg,35.34,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_101027.jpg,train/Non defective/IMG_20201114_101027.jpg,36.18,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_101031.jpg,train/Non defective/IMG_20201114_101031.jpg,37.55,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_101039.jpg,train/Non defective/IMG_20201114_101039.jpg,36.92,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_101046.jpg,train/Non defective/IMG_20201114_101046.jpg,33.35,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_101453.jpg,train/Non defective/IMG_20201114_101453.jpg,33.07,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_101457.jpg,train/Non defective/IMG_20201114_101457.jpg,35.56,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_101500.jpg,train/Non defective/IMG_20201114_101500.jpg,37.81,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_101512.jpg,train/Non defective/IMG_20201114_101512.jpg,27.25,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_101519.jpg,train/Non defective/IMG_20201114_101519.jpg,28.64,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_101529.jpg,train/Non defective/IMG_20201114_101529.jpg,35.91,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_101552.jpg,train/Non defective/IMG_20201114_101552.jpg,35.43,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_101556.jpg,train/Non defective/IMG_20201114_101556.jpg,29.94,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_101559.jpg,train/Non defective/IMG_20201114_101559.jpg,31.75,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_101601.jpg,train/Non defective/IMG_20201114_101601.jpg,29.71,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_101643.jpg,train/Non defective/IMG_20201114_101643.jpg,27.5,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_101645.jpg,train/Non defective/IMG_20201114_101645.jpg,25.28,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_101651.jpg,train/Non defective/IMG_20201114_101651.jpg,36.57,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_101708.jpg,train/Non defective/IMG_20201114_101708.jpg,33.34,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_101720.jpg,train/Non defective/IMG_20201114_101720.jpg,40.71,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_101724.jpg,train/Non defective/IMG_20201114_101724.jpg,35.44,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_101747.jpg,train/Non defective/IMG_20201114_101747.jpg,38.61,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_101755.jpg,train/Non defective/IMG_20201114_101755.jpg,35.46,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_101759.jpg,train/Non defective/IMG_20201114_101759.jpg,28.25,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_101801.jpg,train/Non defective/IMG_20201114_101801.jpg,24.26,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_101807.jpg,train/Non defective/IMG_20201114_101807.jpg,37.7,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_101814.jpg,train/Non defective/IMG_20201114_101814.jpg,31.82,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_101842.jpg,train/Non defective/IMG_20201114_101842.jpg,30.7,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_101844.jpg,train/Non defective/IMG_20201114_101844.jpg,34.35,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_101847.jpg,train/Non defective/IMG_20201114_101847.jpg,35.33,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_101857.jpg,train/Non defective/IMG_20201114_101857.jpg,32.23,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_101859.jpg,train/Non defective/IMG_20201114_101859.jpg,34.29,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_101909.jpg,train/Non defective/IMG_20201114_101909.jpg,34.23,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_101926.jpg,train/Non defective/IMG_20201114_101926.jpg,36.18,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_102051.jpg,train/Non defective/IMG_20201114_102051.jpg,35.01,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_102110.jpg,train/Non defective/IMG_20201114_102110.jpg,38.42,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_102114.jpg,train/Non defective/IMG_20201114_102114.jpg,32.29,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_102117.jpg,train/Non defective/IMG_20201114_102117.jpg,37.29,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_102258.jpg,train/Non defective/IMG_20201114_102258.jpg,35.42,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_102300.jpg,train/Non defective/IMG_20201114_102300.jpg,25.26,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_102303.jpg,train/Non defective/IMG_20201114_102303.jpg,27.58,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_102309.jpg,train/Non defective/IMG_20201114_102309.jpg,32.26,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_102311.jpg,train/Non defective/IMG_20201114_102311.jpg,34.23,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_102319.jpg,train/Non defective/IMG_20201114_102319.jpg,30.47,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_102321.jpg,train/Non defective/IMG_20201114_102321.jpg,31.27,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_102353.jpg,train/Non defective/IMG_20201114_102353.jpg,27.71,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_102404.jpg,train/Non defective/IMG_20201114_102404.jpg,35.92,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_102410.jpg,train/Non defective/IMG_20201114_102410.jpg,33.53,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_102429.jpg,train/Non defective/IMG_20201114_102429.jpg,37.41,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_102441.jpg,train/Non defective/IMG_20201114_102441.jpg,33.28,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_102443.jpg,train/Non defective/IMG_20201114_102443.jpg,31.89,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_102447.jpg,train/Non defective/IMG_20201114_102447.jpg,32.74,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_102450.jpg,train/Non defective/IMG_20201114_102450.jpg,37.67,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_102455.jpg,train/Non defective/IMG_20201114_102455.jpg,36.82,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_102458.jpg,train/Non defective/IMG_20201114_102458.jpg,38.9,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_102506.jpg,train/Non defective/IMG_20201114_102506.jpg,28.56,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_102509.jpg,train/Non defective/IMG_20201114_102509.jpg,25.24,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_102511.jpg,train/Non defective/IMG_20201114_102511.jpg,34.75,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_102542.jpg,train/Non defective/IMG_20201114_102542.jpg,28.99,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_102545.jpg,train/Non defective/IMG_20201114_102545.jpg,28.22,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_102555.jpg,train/Non defective/IMG_20201114_102555.jpg,34.12,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_102558.jpg,train/Non defective/IMG_20201114_102558.jpg,33.78,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_102602.jpg,train/Non defective/IMG_20201114_102602.jpg,37.3,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_102615.jpg,train/Non defective/IMG_20201114_102615.jpg,36.76,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_102623.jpg,train/Non defective/IMG_20201114_102623.jpg,33.08,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_102631.jpg,train/Non defective/IMG_20201114_102631.jpg,31.34,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_102637.jpg,train/Non defective/IMG_20201114_102637.jpg,34.8,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_102641.jpg,train/Non defective/IMG_20201114_102641.jpg,38.46,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_102646.jpg,train/Non defective/IMG_20201114_102646.jpg,37.61,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_102649.jpg,train/Non defective/IMG_20201114_102649.jpg,30.65,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_102701.jpg,train/Non defective/IMG_20201114_102701.jpg,34.76,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_102703.jpg,train/Non defective/IMG_20201114_102703.jpg,27.3,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_102712.jpg,train/Non defective/IMG_20201114_102712.jpg,35.58,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_102714.jpg,train/Non defective/IMG_20201114_102714.jpg,31.67,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_102744.jpg,train/Non defective/IMG_20201114_102744.jpg,37.5,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_102757.jpg,train/Non defective/IMG_20201114_102757.jpg,35.0,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_102759.jpg,train/Non defective/IMG_20201114_102759.jpg,28.35,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_102822.jpg,train/Non defective/IMG_20201114_102822.jpg,31.23,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_102836.jpg,train/Non defective/IMG_20201114_102836.jpg,31.26,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_102839.jpg,train/Non defective/IMG_20201114_102839.jpg,29.16,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_102847.jpg,train/Non defective/IMG_20201114_102847.jpg,32.58,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_102850.jpg,train/Non defective/IMG_20201114_102850.jpg,28.4,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_102854.jpg,train/Non defective/IMG_20201114_102854.jpg,29.15,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_102902.jpg,train/Non defective/IMG_20201114_102902.jpg,30.8,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_102912.jpg,train/Non defective/IMG_20201114_102912.jpg,30.3,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_102922.jpg,train/Non defective/IMG_20201114_102922.jpg,29.04,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_102948.jpg,train/Non defective/IMG_20201114_102948.jpg,29.72,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_103004.jpg,train/Non defective/IMG_20201114_103004.jpg,30.73,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_103008.jpg,train/Non defective/IMG_20201114_103008.jpg,30.37,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_103009.jpg,train/Non defective/IMG_20201114_103009.jpg,30.24,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_103020.jpg,train/Non defective/IMG_20201114_103020.jpg,26.71,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_103022.jpg,train/Non defective/IMG_20201114_103022.jpg,32.08,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_103048.jpg,train/Non defective/IMG_20201114_103048.jpg,32.89,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_103055.jpg,train/Non defective/IMG_20201114_103055.jpg,27.84,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_103114.jpg,train/Non defective/IMG_20201114_103114.jpg,27.81,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_103142.jpg,train/Non defective/IMG_20201114_103142.jpg,33.79,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_103317.jpg,train/Non defective/IMG_20201114_103317.jpg,31.53,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_103321.jpg,train/Non defective/IMG_20201114_103321.jpg,35.13,JPEG,RGB,224,224,False
+train,Non defective,IMG_20201114_103326.jpg,train/Non defective/IMG_20201114_103326.jpg,34.29,JPEG,RGB,224,224,False
+valid,Defective,IMG_20201114_102122.jpg,valid/Defective/IMG_20201114_102122.jpg,38.63,JPEG,RGB,224,224,False
+valid,Defective,IMG_20201114_102159.jpg,valid/Defective/IMG_20201114_102159.jpg,33.64,JPEG,RGB,224,224,False
+valid,Defective,IMG_20201114_102211.jpg,valid/Defective/IMG_20201114_102211.jpg,38.04,JPEG,RGB,224,224,False
+valid,Defective,IMG_20201114_102334.jpg,valid/Defective/IMG_20201114_102334.jpg,34.26,JPEG,RGB,224,224,False
+valid,Defective,IMG_20201114_102344.jpg,valid/Defective/IMG_20201114_102344.jpg,32.22,JPEG,RGB,224,224,False
+valid,Defective,IMG_20201114_102417.jpg,valid/Defective/IMG_20201114_102417.jpg,31.59,JPEG,RGB,224,224,False
+valid,Defective,IMG_20201114_102736.jpg,valid/Defective/IMG_20201114_102736.jpg,29.07,JPEG,RGB,224,224,False
+valid,Defective,IMG_20201114_102818.jpg,valid/Defective/IMG_20201114_102818.jpg,28.71,JPEG,RGB,224,224,False
+valid,Defective,IMG_20201114_102932.jpg,valid/Defective/IMG_20201114_102932.jpg,30.96,JPEG,RGB,224,224,False
+valid,Defective,IMG_20201114_102942.jpg,valid/Defective/IMG_20201114_102942.jpg,32.22,JPEG,RGB,224,224,False
+valid,Defective,IMG_20201114_103106.jpg,valid/Defective/IMG_20201114_103106.jpg,36.22,JPEG,RGB,224,224,False
+valid,Defective,IMG_20201211_121218.jpg,valid/Defective/IMG_20201211_121218.jpg,36.96,JPEG,RGB,224,224,False
+valid,Defective,IMG_20201211_121249.jpg,valid/Defective/IMG_20201211_121249.jpg,41.77,JPEG,RGB,224,224,False
+valid,Defective,IMG_20201211_121324.jpg,valid/Defective/IMG_20201211_121324.jpg,35.99,JPEG,RGB,224,224,False
+valid,Defective,IMG_20201211_121327.jpg,valid/Defective/IMG_20201211_121327.jpg,36.57,JPEG,RGB,224,224,False
+valid,Defective,IMG_20201211_121328.jpg,valid/Defective/IMG_20201211_121328.jpg,36.77,JPEG,RGB,224,224,False
+valid,Defective,IMG_20201211_121329.jpg,valid/Defective/IMG_20201211_121329.jpg,36.29,JPEG,RGB,224,224,False
+valid,Defective,IMG_20201211_121346.jpg,valid/Defective/IMG_20201211_121346.jpg,39.29,JPEG,RGB,224,224,False
+valid,Defective,IMG_20201211_121349.jpg,valid/Defective/IMG_20201211_121349.jpg,39.25,JPEG,RGB,224,224,False
+valid,Defective,IMG_20201211_121358.jpg,valid/Defective/IMG_20201211_121358.jpg,40.75,JPEG,RGB,224,224,False
+valid,Defective,IMG_20201211_121358_1.jpg,valid/Defective/IMG_20201211_121358_1.jpg,41.0,JPEG,RGB,224,224,False
+valid,Defective,IMG_20201211_121524.jpg,valid/Defective/IMG_20201211_121524.jpg,45.17,JPEG,RGB,224,224,False
+valid,Defective,IMG_20201211_121528.jpg,valid/Defective/IMG_20201211_121528.jpg,46.71,JPEG,RGB,224,224,False
+valid,Defective,IMG_20201211_121538.jpg,valid/Defective/IMG_20201211_121538.jpg,47.07,JPEG,RGB,224,224,False
+valid,Defective,IMG_20201211_121540.jpg,valid/Defective/IMG_20201211_121540.jpg,47.17,JPEG,RGB,224,224,False
+valid,Defective,IMG_20201211_121541.jpg,valid/Defective/IMG_20201211_121541.jpg,47.24,JPEG,RGB,224,224,False
+valid,Defective,IMG_20201211_121542.jpg,valid/Defective/IMG_20201211_121542.jpg,44.73,JPEG,RGB,224,224,False
+valid,Defective,IMG_20201211_121655.jpg,valid/Defective/IMG_20201211_121655.jpg,38.53,JPEG,RGB,224,224,False
+valid,Defective,IMG_20201211_121657.jpg,valid/Defective/IMG_20201211_121657.jpg,38.53,JPEG,RGB,224,224,False
+valid,Defective,IMG_20201211_121703.jpg,valid/Defective/IMG_20201211_121703.jpg,38.97,JPEG,RGB,224,224,False
+valid,Defective,IMG_20201211_121709.jpg,valid/Defective/IMG_20201211_121709.jpg,42.54,JPEG,RGB,224,224,False
+valid,Non defective,IMG_20201114_100431.jpg,valid/Non defective/IMG_20201114_100431.jpg,36.76,JPEG,RGB,224,224,False
+valid,Non defective,IMG_20201114_100450.jpg,valid/Non defective/IMG_20201114_100450.jpg,35.98,JPEG,RGB,224,224,False
+valid,Non defective,IMG_20201114_100452.jpg,valid/Non defective/IMG_20201114_100452.jpg,37.58,JPEG,RGB,224,224,False
+valid,Non defective,IMG_20201114_100546.jpg,valid/Non defective/IMG_20201114_100546.jpg,31.58,JPEG,RGB,224,224,False
+valid,Non defective,IMG_20201114_100552.jpg,valid/Non defective/IMG_20201114_100552.jpg,33.66,JPEG,RGB,224,224,False
+valid,Non defective,IMG_20201114_100758.jpg,valid/Non defective/IMG_20201114_100758.jpg,42.58,JPEG,RGB,224,224,False
+valid,Non defective,IMG_20201114_100806.jpg,valid/Non defective/IMG_20201114_100806.jpg,36.41,JPEG,RGB,224,224,False
+valid,Non defective,IMG_20201114_100844.jpg,valid/Non defective/IMG_20201114_100844.jpg,40.21,JPEG,RGB,224,224,False
+valid,Non defective,IMG_20201114_100859.jpg,valid/Non defective/IMG_20201114_100859.jpg,37.76,JPEG,RGB,224,224,False
+valid,Non defective,IMG_20201114_100901.jpg,valid/Non defective/IMG_20201114_100901.jpg,34.65,JPEG,RGB,224,224,False
+valid,Non defective,IMG_20201114_100917.jpg,valid/Non defective/IMG_20201114_100917.jpg,36.33,JPEG,RGB,224,224,False
+valid,Non defective,IMG_20201114_100923.jpg,valid/Non defective/IMG_20201114_100923.jpg,37.01,JPEG,RGB,224,224,False
+valid,Non defective,IMG_20201114_100924.jpg,valid/Non defective/IMG_20201114_100924.jpg,35.52,JPEG,RGB,224,224,False
+valid,Non defective,IMG_20201114_100930.jpg,valid/Non defective/IMG_20201114_100930.jpg,37.75,JPEG,RGB,224,224,False
+valid,Non defective,IMG_20201114_101021.jpg,valid/Non defective/IMG_20201114_101021.jpg,34.45,JPEG,RGB,224,224,False
+valid,Non defective,IMG_20201114_101035.jpg,valid/Non defective/IMG_20201114_101035.jpg,37.62,JPEG,RGB,224,224,False
+valid,Non defective,IMG_20201114_101509.jpg,valid/Non defective/IMG_20201114_101509.jpg,28.79,JPEG,RGB,224,224,False
+valid,Non defective,IMG_20201114_101522.jpg,valid/Non defective/IMG_20201114_101522.jpg,34.39,JPEG,RGB,224,224,False
+valid,Non defective,IMG_20201114_101555.jpg,valid/Non defective/IMG_20201114_101555.jpg,32.88,JPEG,RGB,224,224,False
+valid,Non defective,IMG_20201114_101603.jpg,valid/Non defective/IMG_20201114_101603.jpg,33.71,JPEG,RGB,224,224,False
+valid,Non defective,IMG_20201114_101617.jpg,valid/Non defective/IMG_20201114_101617.jpg,36.22,JPEG,RGB,224,224,False
+valid,Non defective,IMG_20201114_101647.jpg,valid/Non defective/IMG_20201114_101647.jpg,36.59,JPEG,RGB,224,224,False
+valid,Non defective,IMG_20201114_101712.jpg,valid/Non defective/IMG_20201114_101712.jpg,29.95,JPEG,RGB,224,224,False
+valid,Non defective,IMG_20201114_101749.jpg,valid/Non defective/IMG_20201114_101749.jpg,36.14,JPEG,RGB,224,224,False
+valid,Non defective,IMG_20201114_101805.jpg,valid/Non defective/IMG_20201114_101805.jpg,24.96,JPEG,RGB,224,224,False
+valid,Non defective,IMG_20201114_101817.jpg,valid/Non defective/IMG_20201114_101817.jpg,35.63,JPEG,RGB,224,224,False
+valid,Non defective,IMG_20201114_101851.jpg,valid/Non defective/IMG_20201114_101851.jpg,34.17,JPEG,RGB,224,224,False
+valid,Non defective,IMG_20201114_101914.jpg,valid/Non defective/IMG_20201114_101914.jpg,35.44,JPEG,RGB,224,224,False
+valid,Non defective,IMG_20201114_102102.jpg,valid/Non defective/IMG_20201114_102102.jpg,36.5,JPEG,RGB,224,224,False
+valid,Non defective,IMG_20201114_102249.jpg,valid/Non defective/IMG_20201114_102249.jpg,34.36,JPEG,RGB,224,224,False
+valid,Non defective,IMG_20201114_102306.jpg,valid/Non defective/IMG_20201114_102306.jpg,33.56,JPEG,RGB,224,224,False

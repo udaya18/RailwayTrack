@@ -1,0 +1,51 @@
+{
+  "dataset_directory": "D:\\Project\\RailwayTrack_DeepLearning\\dataset",
+  "total_images": 384,
+  "num_classes": 2,
+  "classes": [
+    "Defective",
+    "Non defective"
+  ],
+  "class_counts": {
+    "Defective": 192,
+    "Non defective": 192
+  },
+  "split_counts": {
+    "train": 300,
+    "valid": 62,
+    "test": 22
+  },
+  "split_by_class": {
+    "test": {
+      "Defective": 11,
+      "Non defective": 11
+    },
+    "train": {
+      "Defective": 150,
+      "Non defective": 150
+    },
+    "valid": {
+      "Defective": 31,
+      "Non defective": 31
+    }
+  },
+  "formats": {
+    "JPEG": 383,
+    "WEBP": 1
+  },
+  "resolutions": {
+    "224x224": 384
+  },
+  "corrupted_images_count": 0,
+  "corrupted_files": [],
+  "width_stats": {
+    "min": 224,
+    "max": 224,
+    "mean": 224.0
+  },
+  "height_stats": {
+    "min": 224,
+    "max": 224,
+    "mean": 224.0
+  }
+}
