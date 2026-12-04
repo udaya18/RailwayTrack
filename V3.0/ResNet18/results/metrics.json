@@ -1,0 +1,60 @@
+{
+  "model_key": "resnet18",
+  "model_name": "ResNet18",
+  "description": "18-layer Residual Network pretrained on ImageNet1K and fine-tuned for binary railway track fault classification.",
+  "architecture_overview": "Conv7x7 + MaxPool \u2192 4 Residual Stages (64, 128, 256, 512 channels) \u2192 Global AvgPool \u2192 Linear(512 \u2192 2)",
+  "model_file": "model/resnet18.pth",
+  "device": "cpu",
+  "classes": [
+    "Defective",
+    "Non defective"
+  ],
+  "class_to_idx": {
+    "Defective": 0,
+    "Non defective": 1
+  },
+  "total_parameters": 11177538,
+  "trainable_parameters": 11177538,
+  "training_time_seconds": 2194.1,
+  "best_checkpoint": {
+    "best_epoch": 5,
+    "best_val_loss": 0.3643,
+    "best_val_accuracy": 91.94,
+    "train_accuracy_at_best": 97.0
+  },
+  "hyperparameters": {
+    "MAX_EPOCHS": 30,
+    "EPOCHS_RAN": 12,
+    "INITIAL_LR": 0.0001,
+    "WEIGHT_DECAY": 0.0001,
+    "BATCH_SIZE": 32,
+    "EARLY_STOP_PATIENCE": 7,
+    "LR_SCHEDULER": "ReduceLROnPlateau(factor=0.5, patience=3)",
+    "optimizer": "AdamW",
+    "loss_function": "CrossEntropyLoss"
+  },
+  "dataset": {
+    "train_images": 300,
+    "valid_images": 62,
+    "test_images": 22,
+    "image_size": "224x224",
+    "normalization": "ImageNet mean=[0.485, 0.456, 0.406], std=[0.229, 0.224, 0.225]"
+  },
+  "test_metrics": {
+    "test_loss": 0.4921,
+    "test_accuracy": 81.82,
+    "precision": 0.8182,
+    "recall": 0.8182,
+    "f1_score": 0.8182,
+    "confusion_matrix": [
+      [
+        9,
+        2
+      ],
+      [
+        2,
+        9
+      ]
+    ]
+  }
+}

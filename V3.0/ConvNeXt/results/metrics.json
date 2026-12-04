@@ -1,0 +1,170 @@
+{
+  "model_key": "convnext_tiny",
+  "model_name": "ConvNeXt-Tiny",
+  "description": "Pretrained ImageNet1K ConvNeXt-Tiny with frozen feature backbone and trainable classifier head for fast railway track fault classification.",
+  "architecture_overview": "Frozen ConvNeXt-Tiny Backbone (768-d) \u2192 LayerNorm \u2192 Linear(768 \u2192 2)",
+  "model_file": "model/convnext_tiny.pth",
+  "device": "cpu",
+  "classes": [
+    "Defective",
+    "Non defective"
+  ],
+  "class_to_idx": {
+    "Defective": 0,
+    "Non defective": 1
+  },
+  "total_parameters": 27821666,
+  "trainable_parameters": 3074,
+  "training_time_seconds": 1568.67,
+  "best_checkpoint": {
+    "best_epoch": 9,
+    "best_val_loss": 0.3849,
+    "best_val_accuracy": 85.48,
+    "train_accuracy_at_best": 86.33,
+    "source": "fine_tuning_epoch_9"
+  },
+  "training_history_scope": "Full training run.",
+  "history": [
+    {
+      "epoch": 1,
+      "lr": 0.001,
+      "train_loss": 0.7067,
+      "train_accuracy": 56.33,
+      "val_loss": 0.545,
+      "val_accuracy": 69.35
+    },
+    {
+      "epoch": 2,
+      "lr": 0.001,
+      "train_loss": 0.5891,
+      "train_accuracy": 69.0,
+      "val_loss": 0.4672,
+      "val_accuracy": 75.81
+    },
+    {
+      "epoch": 3,
+      "lr": 0.001,
+      "train_loss": 0.5097,
+      "train_accuracy": 77.67,
+      "val_loss": 0.4333,
+      "val_accuracy": 80.65
+    },
+    {
+      "epoch": 4,
+      "lr": 0.001,
+      "train_loss": 0.4918,
+      "train_accuracy": 78.0,
+      "val_loss": 0.4178,
+      "val_accuracy": 85.48
+    },
+    {
+      "epoch": 5,
+      "lr": 0.001,
+      "train_loss": 0.4515,
+      "train_accuracy": 81.33,
+      "val_loss": 0.4093,
+      "val_accuracy": 85.48
+    },
+    {
+      "epoch": 6,
+      "lr": 0.001,
+      "train_loss": 0.4237,
+      "train_accuracy": 81.0,
+      "val_loss": 0.3964,
+      "val_accuracy": 83.87
+    },
+    {
+      "epoch": 7,
+      "lr": 0.001,
+      "train_loss": 0.4114,
+      "train_accuracy": 83.33,
+      "val_loss": 0.3861,
+      "val_accuracy": 85.48
+    },
+    {
+      "epoch": 8,
+      "lr": 0.001,
+      "train_loss": 0.3841,
+      "train_accuracy": 86.67,
+      "val_loss": 0.3913,
+      "val_accuracy": 83.87
+    },
+    {
+      "epoch": 9,
+      "lr": 0.001,
+      "train_loss": 0.3757,
+      "train_accuracy": 86.33,
+      "val_loss": 0.3849,
+      "val_accuracy": 85.48
+    },
+    {
+      "epoch": 10,
+      "lr": 0.001,
+      "train_loss": 0.3661,
+      "train_accuracy": 83.67,
+      "val_loss": 0.3877,
+      "val_accuracy": 85.48
+    }
+  ],
+  "classification_report": {
+    "Defective": {
+      "precision": 0.75,
+      "recall": 0.5455,
+      "f1_score": 0.6316,
+      "support": 11
+    },
+    "Non defective": {
+      "precision": 0.6429,
+      "recall": 0.8182,
+      "f1_score": 0.72,
+      "support": 11
+    },
+    "macro avg": {
+      "precision": 0.6964,
+      "recall": 0.6818,
+      "f1_score": 0.6758,
+      "support": 22
+    },
+    "weighted avg": {
+      "precision": 0.6964,
+      "recall": 0.6818,
+      "f1_score": 0.6758,
+      "support": 22
+    }
+  },
+  "hyperparameters": {
+    "MAX_EPOCHS": 10,
+    "EPOCHS_RAN": 10,
+    "INITIAL_LR": 0.001,
+    "WEIGHT_DECAY": 0.0001,
+    "BATCH_SIZE": 32,
+    "EARLY_STOP_PATIENCE": 7,
+    "LR_SCHEDULER": "ReduceLROnPlateau(factor=0.5, patience=3)",
+    "optimizer": "AdamW",
+    "loss_function": "CrossEntropyLoss"
+  },
+  "dataset": {
+    "train_images": 300,
+    "valid_images": 62,
+    "test_images": 22,
+    "image_size": "224x224",
+    "normalization": "ImageNet mean=[0.485, 0.456, 0.406], std=[0.229, 0.224, 0.225]"
+  },
+  "test_metrics": {
+    "test_loss": 0.5292,
+    "test_accuracy": 68.18,
+    "precision": 0.6964,
+    "recall": 0.6818,
+    "f1_score": 0.6758,
+    "confusion_matrix": [
+      [
+        6,
+        5
+      ],
+      [
+        2,
+        9
+      ]
+    ]
+  }
+}

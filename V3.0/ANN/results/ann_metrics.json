@@ -1,0 +1,294 @@
+{
+  "model_name": "ANN \u2013 Artificial Neural Network (PyTorch)",
+  "model_file": "model/railway_ann.pth",
+  "device": "cpu",
+  "classes": [
+    "Defective",
+    "Non defective"
+  ],
+  "class_to_idx": {
+    "Defective": 0,
+    "Non defective": 1
+  },
+  "total_parameters": 3179138,
+  "trainable_parameters": 3179138,
+  "training_time_seconds": 137.96,
+  "epochs_completed": 20,
+  "best_checkpoint": {
+    "best_epoch": 19,
+    "best_val_loss": 0.3866,
+    "best_val_accuracy": 80.65,
+    "train_accuracy_at_best": 85.67
+  },
+  "hyperparameters": {
+    "EPOCHS": 20,
+    "LR": 0.001,
+    "BATCH_SIZE": 32,
+    "optimizer": "Adam",
+    "loss_function": "CrossEntropyLoss",
+    "input_size": "64 x 64 x 3 (12,288 features)",
+    "dropout": 0.3
+  },
+  "dataset": {
+    "train_images": 300,
+    "valid_images": 62,
+    "test_images": 22
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.7342,
+      "train_accuracy": 56.33,
+      "val_loss": 0.5706,
+      "val_accuracy": 69.35
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.6708,
+      "train_accuracy": 59.0,
+      "val_loss": 0.6641,
+      "val_accuracy": 61.29
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.6346,
+      "train_accuracy": 67.67,
+      "val_loss": 0.5106,
+      "val_accuracy": 79.03
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.6061,
+      "train_accuracy": 67.33,
+      "val_loss": 0.6254,
+      "val_accuracy": 72.58
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.5115,
+      "train_accuracy": 74.67,
+      "val_loss": 0.5978,
+      "val_accuracy": 66.13
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.4618,
+      "train_accuracy": 77.67,
+      "val_loss": 0.5625,
+      "val_accuracy": 74.19
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.5028,
+      "train_accuracy": 75.67,
+      "val_loss": 0.6283,
+      "val_accuracy": 72.58
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.4372,
+      "train_accuracy": 77.0,
+      "val_loss": 0.6185,
+      "val_accuracy": 72.58
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.4104,
+      "train_accuracy": 81.33,
+      "val_loss": 0.6658,
+      "val_accuracy": 72.58
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.4715,
+      "train_accuracy": 76.0,
+      "val_loss": 0.6194,
+      "val_accuracy": 75.81
+    },
+    {
+      "epoch": 11,
+      "train_loss": 0.4284,
+      "train_accuracy": 79.33,
+      "val_loss": 0.487,
+      "val_accuracy": 77.42
+    },
+    {
+      "epoch": 12,
+      "train_loss": 0.4405,
+      "train_accuracy": 80.0,
+      "val_loss": 0.6124,
+      "val_accuracy": 67.74
+    },
+    {
+      "epoch": 13,
+      "train_loss": 0.3456,
+      "train_accuracy": 84.67,
+      "val_loss": 0.5481,
+      "val_accuracy": 72.58
+    },
+    {
+      "epoch": 14,
+      "train_loss": 0.3284,
+      "train_accuracy": 85.33,
+      "val_loss": 0.6122,
+      "val_accuracy": 69.35
+    },
+    {
+      "epoch": 15,
+      "train_loss": 0.394,
+      "train_accuracy": 82.33,
+      "val_loss": 0.6061,
+      "val_accuracy": 74.19
+    },
+    {
+      "epoch": 16,
+      "train_loss": 0.2934,
+      "train_accuracy": 88.0,
+      "val_loss": 0.6214,
+      "val_accuracy": 69.35
+    },
+    {
+      "epoch": 17,
+      "train_loss": 0.2911,
+      "train_accuracy": 87.67,
+      "val_loss": 0.5283,
+      "val_accuracy": 75.81
+    },
+    {
+      "epoch": 18,
+      "train_loss": 0.3309,
+      "train_accuracy": 85.33,
+      "val_loss": 0.3896,
+      "val_accuracy": 82.26
+    },
+    {
+      "epoch": 19,
+      "train_loss": 0.3054,
+      "train_accuracy": 85.67,
+      "val_loss": 0.3866,
+      "val_accuracy": 80.65
+    },
+    {
+      "epoch": 20,
+      "train_loss": 0.289,
+      "train_accuracy": 87.67,
+      "val_loss": 0.5554,
+      "val_accuracy": 70.97
+    }
+  ],
+  "test_metrics": {
+    "test_loss": 0.6137,
+    "test_accuracy": 72.73,
+    "precision": 0.7273,
+    "recall": 0.7273,
+    "f1_score": 0.7273,
+    "confusion_matrix": [
+      [
+        8,
+        3
+      ],
+      [
+        3,
+        8
+      ]
+    ],
+    "classification_report": {
+      "Defective": {
+        "precision": 0.7273,
+        "recall": 0.7273,
+        "f1_score": 0.7273,
+        "support": 11
+      },
+      "Non defective": {
+        "precision": 0.7273,
+        "recall": 0.7273,
+        "f1_score": 0.7273,
+        "support": 11
+      },
+      "macro avg": {
+        "precision": 0.7273,
+        "recall": 0.7273,
+        "f1_score": 0.7273,
+        "support": 22
+      },
+      "weighted avg": {
+        "precision": 0.7273,
+        "recall": 0.7273,
+        "f1_score": 0.7273,
+        "support": 22
+      }
+    }
+  },
+  "sample_predictions": [
+    {
+      "filename": "IMG_20201114_100159.jpg",
+      "true_label": "Defective",
+      "predicted_label": "Non defective",
+      "confidence": 74.62,
+      "correct": false
+    },
+    {
+      "filename": "IMG_20201114_100209.jpg",
+      "true_label": "Defective",
+      "predicted_label": "Non defective",
+      "confidence": 86.59,
+      "correct": false
+    },
+    {
+      "filename": "IMG_20201114_101124.jpg",
+      "true_label": "Defective",
+      "predicted_label": "Non defective",
+      "confidence": 51.17,
+      "correct": false
+    },
+    {
+      "filename": "IMG_20201114_101200.jpg",
+      "true_label": "Defective",
+      "predicted_label": "Defective",
+      "confidence": 96.76,
+      "correct": true
+    },
+    {
+      "filename": "IMG_20201114_102203.jpg",
+      "true_label": "Defective",
+      "predicted_label": "Defective",
+      "confidence": 69.35,
+      "correct": true
+    },
+    {
+      "filename": "IMG_20201114_102222.jpg",
+      "true_label": "Defective",
+      "predicted_label": "Defective",
+      "confidence": 98.04,
+      "correct": true
+    },
+    {
+      "filename": "IMG_20201114_102819.jpg",
+      "true_label": "Defective",
+      "predicted_label": "Defective",
+      "confidence": 63.87,
+      "correct": true
+    },
+    {
+      "filename": "IMG_20201114_103110.jpg",
+      "true_label": "Defective",
+      "predicted_label": "Defective",
+      "confidence": 82.89,
+      "correct": true
+    },
+    {
+      "filename": "IMG_20201211_121712.jpg",
+      "true_label": "Defective",
+      "predicted_label": "Defective",
+      "confidence": 75.81,
+      "correct": true
+    },
+    {
+      "filename": "IMG_20201211_121712_1.jpg",
+      "true_label": "Defective",
+      "predicted_label": "Defective",
+      "confidence": 89.51,
+      "correct": true
+    }
+  ]
+}
